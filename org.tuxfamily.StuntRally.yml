@@ -1,9 +1,11 @@
 app-id: org.tuxfamily.StuntRally
 runtime: org.freedesktop.Platform
-runtime-version: '24.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 finish-args:
-  - "--device=all"
+  - "--device=dri"
+  - "--device=input"
+  - "--device-if=all:!has-input-device"
   - "--share=ipc"
   - "--share=network"
   - "--socket=x11"
